@@ -21,9 +21,9 @@
       </button>
       <div class="collapse navbar-collapse" id="navLinks">
         <ul class="navbar-nav ms-auto align-items-center gap-1">
-          <li class="nav-item"><a class="nav-link" href="#about-sec">Me</a></li>
-          <li class="nav-item"><a class="nav-link" href="#projects-sec">Builds</a></li>
-          <li class="nav-item"><a class="nav-link" href="#gallery-sec">Scrapbook</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#aboutModal">Me</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#projectsModal">Builds</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#galleryModal">Scrapbook</a></li>
         </ul>
       </div>
     </div>
@@ -31,9 +31,9 @@
 
   <main class="container pb-5">
 
-    <section id="about-sec" class="row g-3 mb-4">
+    <section id="about-sec" class="row g-4 align-items-stretch">
 
-      <div class="col-lg-4">
+      <div class="col-lg-5">
         <div class="info-box h-100 p-4 text-center d-flex flex-column justify-content-between profile-box">
           <div>
             <div class="d-flex justify-content-between align-items-center mb-3">
@@ -70,209 +70,305 @@
         </div>
       </div>
 
-      <div class="col-lg-8">
+      <div class="col-lg-7">
         <div class="row g-3 h-100">
 
-          <div class="col-12">
-            <div class="info-box p-4">
-              <span class="sec-label mb-2">About me in general</span>
-              <h1 class="h3 fw-bold mb-2" id="hi-text">Hewoo! (˶ᵔ ᵕ ᵔ˶)</h1>
-              <p class="mb-3">
-                I'm <strong>Kyo</strong>. I enjoy making apps and websites during my free time~ so much that I currently have <strong>4 personal profile websites</strong> (with their own themes) :3, I'm also a <strong>100% SM Foundation College Scholar</strong>. And as you can see, the theme of this (my 4th personal website) is hydrangeas! I like hydrangeas so much (blue, pink, and violet).
-              </p>
-              <div class="d-flex flex-wrap gap-2">
-                <a href="https://github.com/KTatel" target="_blank" class="btn btn-sm btn-main">Main GitHub (KTatel) ↗</a>
-                <a href="https://github.com/KhloeDTatel" target="_blank" class="btn btn-sm btn-alt">School GitHub (KhloeDTatel) ↗</a>
-                <a href="https://www.linkedin.com/in/khloe-tatel/" target="_blank" class="btn btn-sm btn-main">LinkedIn ↗</a>
-                <a href="https://www.credly.com/users/khloe-tatel" target="_blank" class="btn btn-sm btn-alt">Credly Badges ↗</a>
-                <a href="images/random pics/Tatel_portfolio.html" target="_blank" class="btn btn-sm btn-main">2nd Portfolio HTML ↗</a>
+          <div class="col-sm-6">
+            <button type="button" class="side-btn box-pink w-100 h-100 p-4 text-start d-flex flex-column justify-content-between" data-bs-toggle="modal" data-bs-target="#aboutModal">
+              <span class="sec-label">About me in general</span>
+              <div class="mt-3">
+                <h2 class="h4 fw-bold mb-1">Hewoo! (˶ᵔ ᵕ ᵔ˶)</h2>
+                <p class="small mb-0">Intro, scholar lore & my links ↗</p>
               </div>
-            </div>
-          </div>
-
-          <div class="col-md-6">
-            <div class="info-box h-100 p-4 d-flex flex-column justify-content-between box-purple">
-              <div>
-                <h2 class="h5 fw-bold mb-1">Pufino — Ballad</h2>
-                <p class="small mb-3">Put this on while u scroll through my builds & random pics~</p>
-              </div>
-              <audio controls loop class="w-100 audio-bar">
-                <source src="Pufino - Ballad (freetouse.com).mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </div>
-
-          <div class="col-md-6">
-            <div class="info-box h-100 p-4 d-flex flex-column justify-content-between box-pink">
-              <div>
-                <div class="d-flex justify-content-between align-items-center mb-2">
-                  <span class="sec-label">Facts abt me!</span>
-                  <span id="fact-num" class="small fw-bold">1 / 7 facts</span>
-                </div>
-                <p id="fact-text" class="fw-semibold mb-3">
-1. I like swimming though I almost drowned once
-                </p>
-              </div>
-              <button id="next-fact-btn" class="btn btn-sm btn-main w-100" type="button">
-                Tap to see next fact
-              </button>
-            </div>
-          </div>
-
-          <div class="col-12">
-            <div class="info-box p-4">
-              <div class="row g-3 align-items-center">
-                <div class="col-md-7">
-                  <span class="sec-label mb-2">Me in academe</span>
-                  <ul class="list-unstyled mb-0 small">
-                    <li class="mb-1"> <strong>BSIT @ Asia Pacific College</strong> (100% SM Foundation Scholar)</li>
-                    <li class="mb-1"> <strong>SHS @ STI College Las Piñas</strong> — Mobile App & Web Programming (Rank 1 in Class, Rank 2 out of ~150 IT students)</li>
-                    <li class="mb-1"> Linux Foundation badge, IBM SkillsBuild, Media Relations cert, DAC SMAC Start Brand Ambassador, Build with AI & Arduino Day PH 2026</li>
-                    <li class="mt-2 p-2 rounded-3 note-box">
-                      <strong>So that's why </strong> I never became complacent again after getting a <strong>-10</strong> in SHS Mobile Programming because my final app's database broke! Always double-checking everything now.
-                    </li>
-                  </ul>
-                </div>
-                <div class="col-md-5 text-center">
-                  <img src="images/random pics/pababa.jpg" alt="SHS memory" class="img-fluid rounded-4 pic-border shadow-sm shs-pic">
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <section id="projects-sec" class="info-box p-4 mb-4">
-      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
-        <div>
-          <span class="sec-label">No bashing pls, It's js my whim to make that</span>
-          <h2 class="h4 fw-bold mb-0">Things I've Designed & Built</h2>
-        </div>
-        <div class="d-flex flex-wrap gap-1" id="proj-filters">
-          <button class="btn btn-sm cat-btn active" data-filter="all" type="button">All (6)</button>
-          <button class="btn btn-sm cat-btn" data-filter="web" type="button">Web & UI</button>
-          <button class="btn btn-sm cat-btn" data-filter="mobile" type="button">Mobile Apps</button>
-          <button class="btn btn-sm cat-btn" data-filter="game" type="button">Games & Pixel</button>
-        </div>
-      </div>
-
-      <div class="row g-3" id="proj-grid">
-        <div class="col-md-6 col-lg-4 proj-card" data-cat="web">
-          <div class="inner-card h-100 p-3 rounded-4 d-flex flex-column">
-            <img src="images/projects/Cherry_cipher/intro.png" alt="Cherry Cipher" class="proj-img rounded-3 mb-2">
-            <div class="d-flex justify-content-between align-items-center mb-1">
-              <h3 class="h6 fw-bold mb-0">Cherry Cipher</h3>
-              <span class="tag-pink">Web + SVG</span>
-            </div>
-            <p class="small mb-2 flex-grow-1">Interactive cryptography puzzle platform with growing SVG plants & alchemical rarity artifacts.</p>
-            <span class="stack-text">HTML5 • CSS3 • JS • Custom SVG</span>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 proj-card" data-cat="mobile">
-          <div class="inner-card h-100 p-3 rounded-4 d-flex flex-column">
-            <img src="images/projects/Threadopsy/fabric report.jpg" alt="Threadopsy" class="proj-img rounded-3 mb-2">
-            <div class="d-flex justify-content-between align-items-center mb-1">
-              <h3 class="h6 fw-bold mb-0">Threadopsy</h3>
-              <span class="tag-purple">Android</span>
-            </div>
-            <p class="small mb-2 flex-grow-1">Wardrobe tag scanner app that checks garment fiber ratios, microplastic risk, and fabric care reports.</p>
-            <span class="stack-text">Kotlin • Java • Android Studio</span>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 proj-card" data-cat="web">
-          <div class="inner-card h-100 p-3 rounded-4 d-flex flex-column">
-            <img src="images/projects/LUME/lightmode.png" alt="Lumé" class="proj-img rounded-3 mb-2">
-            <div class="d-flex justify-content-between align-items-center mb-1">
-              <h3 class="h6 fw-bold mb-0">Lumé</h3>
-              <span class="tag-pink">Hackathon</span>
-            </div>
-            <p class="small mb-2 flex-grow-1">AI-powered real-time achievement logger & turnover doc helper built during Build with AI.</p>
-            <span class="stack-text">AI Workflow • Web UI • JS</span>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 proj-card" data-cat="mobile">
-          <div class="inner-card h-100 p-3 rounded-4 d-flex flex-column">
-            <img src="images/projects/KhloeLore/darkmode.jpg" alt="KhloeLore" class="proj-img rounded-3 mb-2">
-            <div class="d-flex justify-content-between align-items-center mb-1">
-              <h3 class="h6 fw-bold mb-0">KhloeLore</h3>
-              <span class="tag-purple">Mobile</span>
-            </div>
-            <p class="small mb-2 flex-grow-1">My personal memory vault Android app featuring dark mode, splash transitions, and custom entries.</p>
-            <span class="stack-text">Java • Android Studio</span>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 proj-card" data-cat="game">
-          <div class="inner-card h-100 p-3 rounded-4 d-flex flex-column">
-            <img src="images/projects/GAME_UNITY/home screen.jpeg" alt="Unity Game" class="proj-img rounded-3 mb-2">
-            <div class="d-flex justify-content-between align-items-center mb-1">
-              <h3 class="h6 fw-bold mb-0">Unity Multi-Level Game</h3>
-              <span class="tag-pink">Game Dev</span>
-            </div>
-            <p class="small mb-2 flex-grow-1">Multi-stage 2D game build scripted in C# with custom level progression and interactive mechanics.</p>
-            <span class="stack-text">C# • Unity Engine</span>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 proj-card" data-cat="game">
-          <div class="inner-card h-100 p-3 rounded-4 d-flex flex-column">
-            <img src="images/projects/PIXELS/bonsai tree.jpeg" alt="Pixel Art" class="proj-img rounded-3 mb-2">
-            <div class="d-flex justify-content-between align-items-center mb-1">
-              <h3 class="h6 fw-bold mb-0">Pixel Sprites & 2nd Portfolio</h3>
-              <span class="tag-purple">Pixel + Web</span>
-            </div>
-            <p class="small mb-2 flex-grow-1">Custom pixel bonsai/door sprites, storyboards, and my earlier gamified GitHub Pages portfolio.</p>
-            <span class="stack-text">Pixel Art • HTML5 • CSS3 • JS</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="gallery-sec" class="info-box p-4 mb-4">
-      <div class="row g-4 align-items-center">
-        <div class="col-lg-5">
-          <span class="sec-label mb-2">Me touching grass</span>
-          <h2 class="h4 fw-bold mb-2">My Random picz</h2>
-          <p class="small mb-3">
-            Doing this activity gave me so much nostalgia...it reminds me of making my first HTML/CSS website back in Grade 11 when I was 15 ;-;
-          </p>
-
-          <div class="d-flex flex-wrap gap-2 mb-3" id="album-tabs">
-            <button class="btn btn-sm album-btn active" data-album="milestones" type="button">Certs & School</button>
-            <button class="btn btn-sm album-btn" data-album="friends" type="button">Oh my life</button>
-            <button class="btn btn-sm album-btn" data-album="pets" type="button">Petsss</button>
-            <button class="btn btn-sm album-btn" data-album="manhwa" type="button">Top Manhwas</button>
-            <button class="btn btn-sm album-btn" data-album="gaming" type="button">Games</button>
-          </div>
-
-          <div class="p-3 rounded-4 box-purple small">
-            <p class="mb-0"><strong>Goal: </strong> Graduate college alongside my friends and live a comfy, happy, successful life.</p>
-          </div>
-        </div>
-
-        <div class="col-lg-7">
-          <div id="picCarousel" class="carousel slide rounded-4 overflow-hidden pic-border shadow-sm" data-bs-ride="carousel">
-            <div class="carousel-inner ratio ratio-16x9" id="carousel-pics">
-            </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#picCarousel" data-bs-slide="prev">
-              <span class="carousel-control-prev-icon"></span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#picCarousel" data-bs-slide="next">
-              <span class="carousel-control-next-icon"></span>
             </button>
           </div>
-          <p id="album-label" class="text-center small fw-semibold mt-2 mb-0">
-            Showing: Certs, Scholarships & Competitions
-          </p>
+
+          <div class="col-sm-6">
+            <button type="button" class="side-btn box-purple w-100 h-100 p-4 text-start d-flex flex-column justify-content-between" data-bs-toggle="modal" data-bs-target="#musicModal">
+              <span class="sec-label">Now playing</span>
+              <div class="mt-3">
+                <h2 class="h4 fw-bold mb-1">Pufino — Ballad</h2>
+                <p class="small mb-0">Put this on while u scroll~</p>
+              </div>
+            </button>
+          </div>
+
+          <div class="col-sm-6">
+            <button type="button" class="side-btn box-purple w-100 h-100 p-4 text-start d-flex flex-column justify-content-between" data-bs-toggle="modal" data-bs-target="#factsModal">
+              <span class="sec-label">Facts abt me!</span>
+              <div class="mt-3">
+                <h2 class="h4 fw-bold mb-1">Random Facts</h2>
+                <p class="small mb-0">Tap to see all 7 facts abt me</p>
+              </div>
+            </button>
+          </div>
+
+          <div class="col-sm-6">
+            <button type="button" class="side-btn box-pink w-100 h-100 p-4 text-start d-flex flex-column justify-content-between" data-bs-toggle="modal" data-bs-target="#academeModal">
+              <span class="sec-label">Me in academe</span>
+              <div class="mt-3">
+                <h2 class="h4 fw-bold mb-1">School & Badges</h2>
+                <p class="small mb-0">APC, STI, certs & my -10 story</p>
+              </div>
+            </button>
+          </div>
+
+          <div class="col-sm-6">
+            <button type="button" class="side-btn box-pink w-100 h-100 p-4 text-start d-flex flex-column justify-content-between" data-bs-toggle="modal" data-bs-target="#projectsModal">
+              <span class="sec-label">No bashing pls</span>
+              <div class="mt-3">
+                <h2 class="h4 fw-bold mb-1">Things I've Designed & Built</h2>
+                <p class="small mb-0">6 builds • Web, Mobile & Games</p>
+              </div>
+            </button>
+          </div>
+
+          <div class="col-sm-6">
+            <button type="button" class="side-btn box-purple w-100 h-100 p-4 text-start d-flex flex-column justify-content-between" data-bs-toggle="modal" data-bs-target="#galleryModal">
+              <span class="sec-label">Me touching grass</span>
+              <div class="mt-3">
+                <h2 class="h4 fw-bold mb-1">My Random picz</h2>
+                <p class="small mb-0">Scrapbook, petsss, manhwa & games</p>
+              </div>
+            </button>
+          </div>
+
         </div>
       </div>
+
     </section>
 
   </main>
+
+  <div class="modal fade" id="aboutModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content custom-modal p-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <span class="sec-label">About me in general</span>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <h1 class="h3 fw-bold mb-2" id="hi-text">Hewoo! (˶ᵔ ᵕ ᵔ˶)</h1>
+        <p class="mb-3">
+          I'm <strong>Kyo</strong>. I enjoy making apps and websites during my free time~ so much that I currently have <strong>4 personal profile websites</strong> (with their own themes) :3, I'm also a <strong>100% SM Foundation College Scholar</strong>. And as you can see, the theme of this (my 4th personal website) is hydrangeas! I like hydrangeas so much (blue, pink, and violet).
+        </p>
+        <div class="d-flex flex-wrap gap-2">
+          <a href="https://github.com/KTatel" target="_blank" class="btn btn-sm btn-main">Main GitHub (KTatel) ↗</a>
+          <a href="https://github.com/KhloeDTatel" target="_blank" class="btn btn-sm btn-alt">School GitHub (KhloeDTatel) ↗</a>
+          <a href="https://www.linkedin.com/in/khloe-tatel/" target="_blank" class="btn btn-sm btn-main">LinkedIn ↗</a>
+          <a href="https://www.credly.com/users/khloe-tatel" target="_blank" class="btn btn-sm btn-alt">Credly Badges ↗</a>
+          <a href="images/random pics/Tatel_portfolio.html" target="_blank" class="btn btn-sm btn-main">2nd Portfolio HTML ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="musicModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content custom-modal box-purple p-4">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <h2 class="h5 fw-bold mb-0">Pufino — Ballad</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <p class="small mb-3">Put this on while u scroll through my builds & random pics~</p>
+        <audio controls loop class="w-100 audio-bar">
+          <source src="Pufino - Ballad (freetouse.com).mp3" type="audio/mpeg">
+        </audio>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="factsModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content custom-modal box-pink p-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <span class="sec-label">Facts abt me!</span>
+          <div class="d-flex align-items-center gap-3">
+            <span id="fact-num" class="small fw-bold">1 / 7 facts</span>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+        </div>
+        <p id="fact-text" class="fw-semibold mb-3">
+1. I like swimming though I almost drowned once
+        </p>
+        <button id="next-fact-btn" class="btn btn-sm btn-main w-100" type="button">
+          Tap to see next fact
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="academeModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content custom-modal p-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <span class="sec-label">Me in academe</span>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="row g-3 align-items-center">
+          <div class="col-md-7">
+            <ul class="list-unstyled mb-0 small">
+              <li class="mb-1"> <strong>BSIT @ Asia Pacific College</strong> (100% SM Foundation Scholar)</li>
+              <li class="mb-1"> <strong>SHS @ STI College Las Piñas</strong> — Mobile App & Web Programming (Rank 1 in Class, Rank 2 out of ~150 IT students)</li>
+              <li class="mb-1"> Linux Foundation badge, IBM SkillsBuild, Media Relations cert, DAC SMAC Start Brand Ambassador, Build with AI & Arduino Day PH 2026</li>
+              <li class="mt-2 p-2 rounded-3 note-box">
+                <strong>So that's why </strong> I never became complacent again after getting a <strong>-10</strong> in SHS Mobile Programming because my final app's database broke! Always double-checking everything now.
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-5 text-center">
+            <img src="images/random pics/pababa.jpg" alt="SHS memory" class="img-fluid rounded-4 pic-border shadow-sm shs-pic">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="projectsModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content custom-modal p-4">
+        <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-3">
+          <div>
+            <span class="sec-label">No bashing pls, It's js my whim to make that</span>
+            <h2 class="h4 fw-bold mb-0 mt-1">Things I've Designed & Built</h2>
+          </div>
+          <div class="d-flex flex-wrap align-items-center gap-2">
+            <div class="d-flex flex-wrap gap-1" id="proj-filters">
+              <button class="btn btn-sm cat-btn active" data-filter="all" type="button">All (6)</button>
+              <button class="btn btn-sm cat-btn" data-filter="web" type="button">Web & UI</button>
+              <button class="btn btn-sm cat-btn" data-filter="mobile" type="button">Mobile Apps</button>
+              <button class="btn btn-sm cat-btn" data-filter="game" type="button">Games & Pixel</button>
+            </div>
+            <button type="button" class="btn-close ms-2" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+        </div>
+
+        <div class="modal-body p-0">
+          <div class="row g-3" id="proj-grid">
+            <div class="col-md-6 col-lg-4 proj-card" data-cat="web">
+              <div class="inner-card h-100 p-3 rounded-4 d-flex flex-column">
+                <img src="images/projects/Cherry_cipher/intro.png" alt="Cherry Cipher" class="proj-img rounded-3 mb-2">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h3 class="h6 fw-bold mb-0">Cherry Cipher</h3>
+                  <span class="tag-pink">Web + SVG</span>
+                </div>
+                <p class="small mb-2 flex-grow-1">Interactive cryptography puzzle platform with growing SVG plants & alchemical rarity artifacts.</p>
+                <span class="stack-text">HTML5 • CSS3 • JS • Custom SVG</span>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 proj-card" data-cat="mobile">
+              <div class="inner-card h-100 p-3 rounded-4 d-flex flex-column">
+                <img src="images/projects/Threadopsy/fabric report.jpg" alt="Threadopsy" class="proj-img rounded-3 mb-2">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h3 class="h6 fw-bold mb-0">Threadopsy</h3>
+                  <span class="tag-purple">Android</span>
+                </div>
+                <p class="small mb-2 flex-grow-1">Wardrobe tag scanner app that checks garment fiber ratios, microplastic risk, and fabric care reports.</p>
+                <span class="stack-text">Kotlin • Java • Android Studio</span>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 proj-card" data-cat="web">
+              <div class="inner-card h-100 p-3 rounded-4 d-flex flex-column">
+                <img src="images/projects/LUME/lightmode.png" alt="Lumé" class="proj-img rounded-3 mb-2">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h3 class="h6 fw-bold mb-0">Lumé</h3>
+                  <span class="tag-pink">Hackathon</span>
+                </div>
+                <p class="small mb-2 flex-grow-1">AI-powered real-time achievement logger & turnover doc helper built during Build with AI.</p>
+                <span class="stack-text">AI Workflow • Web UI • JS</span>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 proj-card" data-cat="mobile">
+              <div class="inner-card h-100 p-3 rounded-4 d-flex flex-column">
+                <img src="images/projects/KhloeLore/darkmode.jpg" alt="KhloeLore" class="proj-img rounded-3 mb-2">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h3 class="h6 fw-bold mb-0">KhloeLore</h3>
+                  <span class="tag-purple">Mobile</span>
+                </div>
+                <p class="small mb-2 flex-grow-1">My personal memory vault Android app featuring dark mode, splash transitions, and custom entries.</p>
+                <span class="stack-text">Java • Android Studio</span>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 proj-card" data-cat="game">
+              <div class="inner-card h-100 p-3 rounded-4 d-flex flex-column">
+                <img src="images/projects/GAME_UNITY/home screen.jpeg" alt="Unity Game" class="proj-img rounded-3 mb-2">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h3 class="h6 fw-bold mb-0">Unity Multi-Level Game</h3>
+                  <span class="tag-pink">Game Dev</span>
+                </div>
+                <p class="small mb-2 flex-grow-1">Multi-stage 2D game build scripted in C# with custom level progression and interactive mechanics.</p>
+                <span class="stack-text">C# • Unity Engine</span>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 proj-card" data-cat="game">
+              <div class="inner-card h-100 p-3 rounded-4 d-flex flex-column">
+                <img src="images/projects/PIXELS/bonsai tree.jpeg" alt="Pixel Art" class="proj-img rounded-3 mb-2">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h3 class="h6 fw-bold mb-0">Pixel Sprites & 2nd Portfolio</h3>
+                  <span class="tag-purple">Pixel + Web</span>
+                </div>
+                <p class="small mb-2 flex-grow-1">Custom pixel bonsai/door sprites, storyboards, and my earlier gamified GitHub Pages portfolio.</p>
+                <span class="stack-text">Pixel Art • HTML5 • CSS3 • JS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content custom-modal p-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <span class="sec-label">Me touching grass</span>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-0">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-5">
+              <h2 class="h4 fw-bold mb-2">My Random picz</h2>
+              <p class="small mb-3">
+                Doing this activity gave me so much nostalgia...it reminds me of making my first HTML/CSS website back in Grade 11 when I was 15 ;-;
+              </p>
+
+              <div class="d-flex flex-wrap gap-2 mb-3" id="album-tabs">
+                <button class="btn btn-sm album-btn active" data-album="milestones" type="button">Certs & School</button>
+                <button class="btn btn-sm album-btn" data-album="friends" type="button">Oh my life</button>
+                <button class="btn btn-sm album-btn" data-album="pets" type="button">Petsss</button>
+                <button class="btn btn-sm album-btn" data-album="manhwa" type="button">Top Manhwas</button>
+                <button class="btn btn-sm album-btn" data-album="gaming" type="button">Games</button>
+              </div>
+
+              <div class="p-3 rounded-4 box-purple small">
+                <p class="mb-0"><strong>Goal: </strong> Graduate college alongside my friends and live a comfy, happy, successful life.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-7">
+              <div id="picCarousel" class="carousel slide rounded-4 overflow-hidden pic-border shadow-sm" data-bs-ride="carousel">
+                <div class="carousel-inner ratio ratio-16x9" id="carousel-pics">
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#picCarousel" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#picCarousel" data-bs-slide="next">
+                  <span class="carousel-control-next-icon"></span>
+                </button>
+              </div>
+              <p id="album-label" class="text-center small fw-semibold mt-2 mb-0">
+                Showing: Certs, Scholarships & Competitions
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
 </body>
 </html>

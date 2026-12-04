@@ -41,6 +41,7 @@ h1, h2, h3 {
   letter-spacing: 0.14em;
   background: linear-gradient(135deg, #be185d, #7c3aed, #2563eb);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
@@ -106,6 +107,7 @@ h1, h2, h3 {
 
 .pfp-box {
   width: 300px;
+  max-width: 100%;
   height: 500px;
   border-radius: 22px;
   padding: 5px;
@@ -184,6 +186,40 @@ h1, h2, h3 {
 .btn-alt:hover {
   background: #f3e8ff;
   color: var(--purple-dark);
+}
+
+.side-btn {
+  border: 2px solid var(--card-border);
+  border-radius: 26px;
+  color: var(--main-text);
+  min-height: 185px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 12px 30px rgba(124, 58, 237, 0.08), 0 4px 12px rgba(236, 72, 153, 0.06);
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+  cursor: pointer;
+}
+
+.side-btn:hover {
+  transform: translateY(-5px);
+  border-color: var(--pink-main);
+  box-shadow: 0 16px 34px rgba(236, 72, 153, 0.16);
+}
+
+.side-btn .sec-label {
+  align-self: flex-start;
+}
+
+.side-btn p {
+  color: var(--purple-dark);
+  opacity: 0.82;
+}
+
+.custom-modal {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(16px);
+  border: 2px solid var(--card-border);
+  border-radius: 26px;
+  box-shadow: 0 20px 50px rgba(76, 29, 149, 0.2);
 }
 
 .audio-bar {
