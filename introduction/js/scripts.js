@@ -134,3 +134,28 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 
+
+const prevFactBtn = document.getElementById("prev-fact-btn");
+const factBar = document.getElementById("fact-bar");
+
+function updateFact() {
+  factTxt.textContent = randomFacts[fIdx];
+  factCounter.textContent = `${fIdx + 1} / ${randomFacts.length} facts`;
+  if (factBar) factBar.style.width = `${((fIdx + 1) / randomFacts.length) * 100}%`;
+}
+
+if (nextFactBtn && prevFactBtn && factTxt && factCounter) {
+  nextFactBtn.addEventListener("click", () => {
+    fIdx = (fIdx + 1) % randomFacts.length;
+    updateFact();
+  });
+  prevFactBtn.addEventListener("click", () => {
+    fIdx = (fIdx - 1 + randomFacts.length) % randomFacts.length;
+    updateFact();
+  });
+}
+
+
+
+
+
