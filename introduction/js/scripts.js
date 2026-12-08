@@ -11,7 +11,6 @@
     const prevFactBtn = document.getElementById("prev-fact-btn");
     const factTxt = document.getElementById("fact-text");
     const factCounter = document.getElementById("fact-num");
-    const factBar = document.getElementById("fact-bar");
 
     const randomFacts = [
       "1. I like swimming though I almost drowned once",
@@ -29,9 +28,6 @@
       if (!factTxt || !factCounter) return;
       factTxt.textContent = randomFacts[fIdx];
       factCounter.textContent = `${fIdx + 1} / ${randomFacts.length} facts`;
-      if (factBar) {
-        factBar.style.width = `${((fIdx + 1) / randomFacts.length) * 100}%`;
-      }
     }
 
     if (nextFactBtn) {
