@@ -1,4 +1,3 @@
-<script>
   document.addEventListener("DOMContentLoaded", () => {
     const hiTxt = document.getElementById("hi-text");
     if (hiTxt) {

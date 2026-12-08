@@ -57,7 +57,7 @@
               <span class="tag-pink">Likes Reading</span>
               <span class="tag-purple">Likes Talking</span>
               <span class="tag-pink">Loves Galaxy</span>
-              <span class="tag-purple">Things < Foods </span>
+              <span class="tag-purple">Food over things </span>
               <span class="tag-pink">I hate oranges</span>
               <span class="tag-purple">I hate being bored</span>
               <span class="tag-pink">I'm not hardworking, I'm just bored (sometimes)</span>
@@ -75,7 +75,7 @@
 
           <div class="col-sm-6">
             <button type="button" class="side-btn box-pink w-100 h-100 p-4 text-start d-flex flex-column justify-content-between" data-bs-toggle="modal" data-bs-target="#aboutModal">
-              <span class="sec-label">About me in general</span> </div>
+              <span class="sec-label">About me in general</span>
               <div class="mt-3">
                 <h2 class="h4 fw-bold mb-1">Hewoo! (˶ᵔ ᵕ ᵔ˶)</h2>
                 <p class="small mb-0">Intro, scholar lore & my links ↗</p>
@@ -92,25 +92,17 @@
               </div>
             </button>
           </div>
-<div class="progress mb-3" style="height: 6px;">
-  <div id="fact-bar" class="progress-bar" style="width: 14%; background: linear-gradient(135deg, #ec4899, #8b5cf6);"></div>
-</div>
 
-<div class="d-flex gap-2">
-  <button id="prev-fact-btn" class="btn btn-sm btn-alt w-50" type="button">Previous</button>
-  <button id="next-fact-btn" class="btn btn-sm btn-main w-50" type="button">Next fact</button>
-</div>
-
-<div class="col-sm-6">
-  <button type="button" class="side-btn box-purple w-100 h-100 p-4 text-start d-flex flex-column justify-content-between" data-bs-toggle="modal" data-bs-target="#factsModal">
-    <span class="sec-label">Facts abt me!</span>
-    <div class="mt-3">
-      <h2 class="h4 fw-bold mb-1">Random Facts</h2>
-      <p class="small mb-0">Tap to see all 7 facts abt me</p>
-    </div>
-  </button>
-</div>
-
+         <div class="col-sm-6">
+          <button type="button" class="side-btn box-purple w-100 h-100 p-4 text-start d-flex flex-column justify-content-between" data-bs-toggle="modal" data-bs-target="#factsModal">
+            <span class="sec-label">Facts abt me!</span>
+            <div class="mt-3">
+              <h2 class="h4 fw-bold mb-1">Random Facts</h2>
+              <p class="small mb-0">Tap to see all 7 facts abt me</p>
+            </div>
+          </button>
+        </div>
+        
           <div class="col-sm-6">
             <button type="button" class="side-btn box-pink w-100 h-100 p-4 text-start d-flex flex-column justify-content-between" data-bs-toggle="modal" data-bs-target="#academeModal">
               <span class="sec-label">Me in academe</span>
@@ -198,9 +190,14 @@
         <p id="fact-text" class="fw-semibold mb-3">
 1. I like swimming though I almost drowned once
         </p>
-        <button id="next-fact-btn" class="btn btn-sm btn-main w-100" type="button">
-          Tap to see next fact
-        </button>
+        <div class="d-flex gap-2">
+          <button id="prev-fact-btn" class="btn btn-sm btn-alt w-50" type="button">
+            Previous fact
+          </button>
+          <button id="next-fact-btn" class="btn btn-sm btn-main w-50" type="button">
+            Next fact
+          </button>
+        </div>
       </div>
     </div>
   </div>
